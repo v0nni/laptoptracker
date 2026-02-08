@@ -3,6 +3,8 @@
 ## Overview
 This is a Salesforce-based Employee Laptop & Asset Tracker.  
 It manages company-owned laptops and other IT assets, tracking assignments, returns, and conditions.  
+<img width="536" height="424" alt="laptopTracker" src="https://github.com/user-attachments/assets/27b1e6b6-376e-4dfa-af85-7c7db3eeb88b" />
+
 
 It demonstrates practical Salesforce skills:
 - Data modeling with **custom & standard objects**
