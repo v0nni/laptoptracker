@@ -74,7 +74,8 @@ It demonstrates practical Salesforce skills:
 ---
 
 ## **Visual Diagram**
-![Schema Diagram](schema-diagram.png)
+
+<img width="536" height="424" alt="laptopSchema" src="https://github.com/user-attachments/assets/e72363d4-d396-4276-bfa4-62cca0b2a291" />
 
 ---
 
